@@ -25,3 +25,5 @@ var voronoi_image = Image.new()
 voronoi_image.create(int(voronoi_bounding_box.size.x), int(voronoi_bounding_box.size.y),false,Image.FORMAT_RGBA8)
 ```
 
+On remarque au travers du format de l'image `Image.FORMAT_RGBA8` qu'elle contient une _**couche alpha**_.
+
