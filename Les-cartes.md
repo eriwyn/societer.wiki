@@ -25,5 +25,5 @@ var voronoi_image = Image.new()
 voronoi_image.create(int(voronoi_bounding_box.size.x), int(voronoi_bounding_box.size.y),false,Image.FORMAT_RGBA8)
 ```
 
-On remarque au travers du format de l'image `Image.FORMAT_RGBA8` qu'elle contient une _**couche alpha**_.
+On remarque au travers du format de l'image `Image.FORMAT_RGBA8` qu'elle contient une _**couche alpha**_. Nous allons maintenant calculer, pour chaque pixel de cette petite image, la valeur de cette couche alpha. Il s'agit d'un nombre compris entre `0.0` et `1.0` et qui va donner pour ce pixel son degré de transparence.
 
