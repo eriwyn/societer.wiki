@@ -1,3 +1,14 @@
 # Génération des cartes
 
 La génération des cartes est la dernière opération réalisée lors de la création d'un nouveau monde. Les cartes sont des images au format PNG. Elles son stockées dans le dossier utilisateur du terrain : `user://terrain/<nom du monde>/<nom du fichier image>.png`
+
+La génération des cartes s'effectue par un parcours des `VoronoiCenter` d'une instance de la classe `Terrain` \:
+
+```gdscript
+for center in terrain.get_centers():
+  if not center.get_data("water"):
+    var voronoi = center.get_data("voronoi")
+    var voronoi_bounding_box = center.get_data("voronoi_bounding_box")
+```
+
+
