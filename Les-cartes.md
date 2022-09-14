@@ -62,3 +62,19 @@ Il s'agit de la fonction suivante \:
 ```gdscript
 var alpha = Global.pixel_area(voronoi, pixel)
 ```
+
+Cette fonction est implémentée dans la classe Global \:
+
+```gdscript
+func pixel_area(voronoi, pixel):
+  var polygons = Geometry.intersect_polygons_2d(voronoi, pixel)
+  var number = polygons.size()
+  var area = 0.0
+  if(number == 0):
+    return(0.0)
+    if(number > 1):
+      print_debug("Number of polygons : %d" % (number))
+      for idx in number:
+        area += polygon_area(polygons[idx])
+  return(area)
+```
