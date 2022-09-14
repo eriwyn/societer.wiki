@@ -78,3 +78,14 @@ func pixel_area(voronoi, pixel):
         area += polygon_area(polygons[idx])
   return(area)
 ```
+
+Nous pouvons maintenant calculer la couleur du pixel en fonction du _**biome**_ du _**center**_ et initialiser le pixel dans l'image \:
+
+```gdscript
+var color
+if center.get_data("coast"):
+  color = Color(0.708, 0.646, 0.138, alpha)
+else:
+  color = Color(0.253, 0.621, 0.229, alpha)
+voronoi_image.set_pixel(x,y,color)
+```
