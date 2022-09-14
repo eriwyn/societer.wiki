@@ -54,3 +54,11 @@ Sur l'image ci-dessus \:
 - en rouge, nous avons le `voronoi_bounding_box`
 - en bleu, nous avons le _**polygone**_ `pixel`
 - en vert (plein), nous avons le _**polygone**_ `voronoi`
+
+L'intersection entre le polygone voronoi et le polygone pixel nous donne une nouvelle forme qui, si nous calculons sa surface, nous donne exactement ce dont vous avons besoin, a savoir le pourcentage de remplissage du pixel, c'est a dire la valeur de le couche alpha pour notre pixel.
+
+Il s'agit de la fonction suivante \:
+
+```gdscript
+var alpha = Global.pixel_area(voronoi, pixel)
+```
