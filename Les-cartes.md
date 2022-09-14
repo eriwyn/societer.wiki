@@ -49,3 +49,8 @@ Nous avons maintenant deux polygones \:
 - `pixel`
 
 ![voronoi_carte](https://user-images.githubusercontent.com/563483/190248232-54686572-ad07-4d9e-81be-625f1e292df1.svg)
+
+Sur l'image ci-dessus \:
+- en rouge, nous avons le `voronoi_bounding_box`
+- en bleu, nous avons le _**polygone**_ `pixel`
+- en vert (plein), nous avons le _**polygone**_ `voronoi`
