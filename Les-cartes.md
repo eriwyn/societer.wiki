@@ -48,7 +48,7 @@ Nous avons maintenant deux polygones \:
 - `voronoi`
 - `pixel`
 
-![voronoi_carte](https://user-images.githubusercontent.com/563483/190248232-54686572-ad07-4d9e-81be-625f1e292df1.svg)
+![voronoi_carte](https://user-images.githubusercontent.com/563483/190249423-00b510a8-ccb2-4383-858f-1a19278699ac.svg)
 
 Sur l'image ci-dessus \:
 - en rouge, nous avons le `voronoi_bounding_box`
