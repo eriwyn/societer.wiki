@@ -27,3 +27,22 @@ voronoi_image.create(int(voronoi_bounding_box.size.x), int(voronoi_bounding_box.
 
 On remarque au travers du format de l'image `Image.FORMAT_RGBA8` qu'elle contient une _**couche alpha**_. Nous allons maintenant calculer, pour chaque pixel de cette petite image, la valeur de cette couche alpha. Il s'agit d'un nombre compris entre `0.0` et `1.0` et qui va donner pour ce pixel son degré de transparence.
 
+Donc, pour chaque pixel de cette petite image \:
+
+```gdscript
+for x in int(voronoi_bounding_box.size.x):
+  for y in int(voronoi_bounding_box.size.y):
+```
+
+Nous allons calculer le _**polygone**_ du pixel \:
+
+```gdscript
+var pixel = []
+pixel.append(Vector2(voronoi_bounding_box.position.x + x, voronoi_bounding_box.position.y + y))
+pixel.append(Vector2(voronoi_bounding_box.position.x + x + 1, voronoi_bounding_box.position.y + y))
+pixel.append(Vector2(voronoi_bounding_box.position.x + x + 1, voronoi_bounding_box.position.y + y + 1))
+pixel.append(Vector2(voronoi_bounding_box.position.x + x, voronoi_bounding_box.position.
+```
+
+
+
