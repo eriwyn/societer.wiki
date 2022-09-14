@@ -89,3 +89,9 @@ else:
   color = Color(0.253, 0.621, 0.229, alpha)
 voronoi_image.set_pixel(x,y,color)
 ```
+
+Il ne nous reste plus qu'à appliquer cette petite image du _**voronoi**_ à la grande image de la carte \:
+
+```gdscript
+image.blend_rect(voronoi_image,Rect2(0.0,0.0,voronoi_bounding_box.size.x,voronoi_bounding_box.size.y),voronoi_bounding_box.position)
+```
