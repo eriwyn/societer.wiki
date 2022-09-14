@@ -48,5 +48,4 @@ Nous avons maintenant deux polygones \:
 - `voronoi`
 - `pixel`
 
-
-![voronoi_carte](https://user-images.githubusercontent.com/563483/190247871-2b195fa2-a5f5-4316-af30-6bf4950b9fd6.svg)
+![voronoi_carte](https://user-images.githubusercontent.com/563483/190248232-54686572-ad07-4d9e-81be-625f1e292df1.svg)
