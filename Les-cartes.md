@@ -18,7 +18,7 @@ La variable `voronoi` contient le _polygone_ que forme le **_voronoi_** pour ce 
 La variable `voronoi_bounding_box` est un objet de la classe [`Rect2`](https://docs.godotengine.org/fr/stable/classes/class_rect2.html).
 Cet objet mémorise la _**position**_ ainsi que la _**taille**_ du rectangle qui contient le _**voronoi**_.
 
-On commence par créer une image de la taille du voronoi_bounding_box \:
+On commence par créer une image de la taille du `voronoi_bounding_box` \:
 
 ```gdscript
 var voronoi_image = Image.new()
