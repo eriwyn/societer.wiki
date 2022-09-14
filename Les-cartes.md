@@ -13,7 +13,7 @@ for center in terrain.get_centers():
     var voronoi_bounding_box = center.get_data("voronoi_bounding_box")
 ```
 
-La variable `voronoi` contient le _polygone_ que forme le **_voronoi_** pour ce point. Il s'agit d'un tableau de `Vector2`.
+La variable `voronoi` contient le _polygone_ que forme le **_voronoi_** pour ce point. Il s'agit d'un tableau de [`Vector2`](https://docs.godotengine.org/fr/stable/classes/class_vector2.html).
 
-La variable `voronoi_bounding_box` est un objet de la classe `Rect2`.
+La variable `voronoi_bounding_box` est un objet de la classe [`Rect2`](https://docs.godotengine.org/fr/stable/classes/class_rect2.html).
 
