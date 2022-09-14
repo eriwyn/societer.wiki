@@ -44,5 +44,7 @@ pixel.append(Vector2(voronoi_bounding_box.position.x + x + 1, voronoi_bounding_b
 pixel.append(Vector2(voronoi_bounding_box.position.x + x, voronoi_bounding_box.position.
 ```
 
-
+Nous avons maintenant deux polygones \:
+- `voronoi`
+- `pixel`
 
