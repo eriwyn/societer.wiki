@@ -1,6 +1,8 @@
 # Génération des cartes
 
-La génération des cartes est la dernière opération réalisée lors de la création d'un nouveau monde. Les cartes sont des images au format PNG. Elles son stockées dans le dossier utilisateur du terrain : `user://terrain/<nom du monde>/<nom du fichier image>.png`
+La génération des cartes est la dernière opération réalisée lors de la création d'un nouveau monde. Les cartes sont des images au format PNG. Elles son stockées dans le dossier utilisateur du terrain \:
+
+`user://terrain/<nom du monde>/<nom du fichier image>.png`
 
 La génération des cartes s'effectue par un parcours des `VoronoiCenter` d'une instance de la classe `Terrain` \:
 
@@ -11,4 +13,7 @@ for center in terrain.get_centers():
     var voronoi_bounding_box = center.get_data("voronoi_bounding_box")
 ```
 
+La variable `voronoi` contient le _polygone_ que forme le **_voronoi_** pour ce point. Il s'agit d'un tableau de `Vector2`.
+
+La variable `voronoi_bounding_box` est un objet de la classe `Rect2`.
 
