@@ -79,7 +79,7 @@ func pixel_area(voronoi, pixel):
   return(area)
 ```
 
-Et la fonction polygon_area() est elle aussi implémentée dans la classe Global \:
+Et la fonction `polygon_area()` est elle aussi implémentée dans la classe Global \:
 
 ```gdscript
 func polygon_area(polygon):
