@@ -79,6 +79,32 @@ func pixel_area(voronoi, pixel):
   return(area)
 ```
 
+Et la fonction polygon_area() est elle aussi implémentée dans la classe Global \:
+
+```gdscript
+func polygon_area(polygon):
+  var a = 0.0
+  var b = 0.0
+  var next = 0
+  var size = polygon.size()
+  if(Geometry.is_polygon_clockwise(polygon)):
+    for idx in range(size-1, -1, -1):
+      next = idx - 1
+      if(next == 0):
+        next = size - 1
+      a += polygon[idx].x * polygon[next].y
+      b += polygon[idx].y * polygon[next].x
+  else:
+    for idx in size:
+      next = idx + 1
+      if(next == size):
+        next = 0
+      a += polygon[idx].x * polygon[next].y
+      b += polygon[idx].y * polygon[next].x
+  return((a - b) / 2.0)
+```
+Il s'agit de l'algorithme de calcul de la surface d'un polygone quelconque.
+
 Nous pouvons maintenant calculer la couleur du pixel en fonction du _**biome**_ du _**center**_ et initialiser le pixel dans l'image \:
 
 ```gdscript
