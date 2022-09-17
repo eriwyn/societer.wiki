@@ -103,7 +103,7 @@ func polygon_area(polygon):
       b += polygon[idx].y * polygon[next].x
   return((a - b) / 2.0)
 ```
-Il s'agit de l'algorithme de calcul de la surface d'un polygone quelconque.
+Il s'agit de l'algorithme de calcul de la [surface d'un polygone irrégulier](https://fr.wikihow.com/calculer-la-surface-d%27un-polygone#Trouver-l.E2.80.99aire-d.E2.80.99un-polygone-irr.C3.A9gulier).
 
 Nous pouvons maintenant calculer la couleur du pixel en fonction du _**biome**_ du _**center**_ et initialiser le pixel dans l'image \:
 
